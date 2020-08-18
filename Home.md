@@ -2,7 +2,7 @@
 
 1.安装Golang1.13
 
-2.编译PD
+2.编译PD。使用国内主机耽误太多时间，改用海外主机。
 git clone https://github.com/pingcap/pd
 cd pd
 make build
@@ -25,7 +25,8 @@ func newTikvTxnWithStartTS(store *tikvStore, startTS uint64, replicaReadSeed uin
 分别添加
 logutil.BgLogger().Info("hello transaction")
 
-6.重新编译tiDB
+6.重新编译tiDB, 过程如上
+
 7.启动服务
 ./pd-server \
   --name=pd1 \
