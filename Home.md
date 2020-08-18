@@ -34,7 +34,7 @@ logutil.BgLogger().Info("hello transaction")
   --peer-urls="http://127.0.0.1:2380" \
   --initial-cluster="pd1=http://127.0.0.1:2380" \
   --log-file=pd1.log &
-# start tikv, 3 instances
+
 ./tikv-server \
   --pd-endpoints="127.0.0.1:2379" \
   --addr="127.0.0.1:20160" \
