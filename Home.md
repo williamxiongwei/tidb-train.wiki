@@ -58,4 +58,4 @@ logutil.BgLogger().Info("hello transaction")
 
 8.测试
 
-tail -f tidb1.log 发现，每一秒出现两次 hello transaction
+tail -f tidb1.log 发现 hello transaction
